@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://thanksgiving.protechsystems.lk/sitemap.xml
